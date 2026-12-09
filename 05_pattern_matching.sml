@@ -19,7 +19,7 @@ fun fib(0) = 1
 
 fib(5);
 fib(10);
-fib(27);
+fib(15);
 
 (* Length of a list *)
 
