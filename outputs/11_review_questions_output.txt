@@ -1,0 +1,42 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 11_review_questions.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val maxThree = fn: int * int * int -> int;
+val it = 8: int;
+val isEven = fn: int -> bool;
+val it = true: bool;
+val it = false: bool;
+val product = fn: int list -> int;
+val it = 24: int;
+val contains = fn: ∀ ''a . ''a * ''a list -> bool;
+val it = true: bool;
+val it = false: bool;
+val count = fn: ∀ ''a . ''a * ''a list -> int;
+val it = 3: int;
+val last = fn: ∀ 'a . 'a list -> 'a;
+val it = 5: int;
+val remove = fn: ∀ ''a . ''a * ''a list -> ''a list;
+val it = [1, 3, 4]: int list;
+val squareAll = fn: int list -> int list;
+val it = [1, 4, 9, 16]: int list;
+val sumEven = fn: int list -> int;
+val it = 12: int;
+val isPalindrome = fn: ∀ ''a . ''a List.list -> bool;
+val it = true: bool;
+val it = false: bool;
+val multiply = fn: int -> int -> int;
+val it = 20: int;
+val multiplyByThree = fn: int -> int;
+val it = 15: int;
+val a = (5, 3.5): int * real;
+val b = [true, false, true]: bool list;
+val c = [[1, 2], [3, 4]]: int list list;
+val example = fn: int * real -> int;
+val example2 = fn: int * real -> real;
+
+----- End of Output -----
