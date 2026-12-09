@@ -1,0 +1,44 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 03_tuples_lists.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val t1 = (1, 2, 3): int * int * int;
+val t2 = (4, (5.0, 6)): int * (real * int);
+val t3 = (7, 8.0, "nine"): int * real * string;
+val t4 = (1, true, (1, 2)): int * bool * (int * int);
+val it = 1: int;
+val it = 2: int;
+val it = 3: int;
+val it = 4: int;
+val it = (5.0, 6): real * int;
+val it = 6: int;
+val it = 1: int;
+val it = true: bool;
+val it = (1, 2): int * int;
+val numbers = [1, 2, 3, 4, 5]: int list;
+val booleans = [true, false, true]: bool list;
+val names = ["Jay", "John", "Sam"]: string list;
+val nested = [[1, 2, 3], [4, 5], [6]]: int list list;
+val it = []: ∀ 'a . 'a list;
+val it = []: ∀ 'a . 'a list;
+val it = 1: int;
+val it = [1, 2]: int list;
+val it = [2, 3]: int list;
+val it = [[3]]: int list list;
+val it = [5]: int list;
+val it = [1, 2, 3]: int list;
+val it = [[1, 2], [3], [4, 5]]: int list list;
+val it = [1, 2, 3, 4]: int list;
+val it = [5, 6]: int list;
+val it = true: bool;
+val it = false: bool;
+val it = true: bool;
+val it = true: bool;
+val it = true: bool;
+val it = false: bool;
+
+----- End of Output -----
