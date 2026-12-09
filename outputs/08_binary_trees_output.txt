@@ -1,0 +1,58 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 08_binary_trees.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val btempty = btempty: ∀ 'a . 'a BinaryTree;
+val bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree -> 'a BinaryTree;
+
+datatype 'a BinaryTree = {
+    con btempty = btempty: ∀ 'a . 'a BinaryTree;
+    con bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree -> 'a BinaryTree;
+};
+
+val Tree1 = bt (3, btempty, btempty): int BinaryTree;
+val Tree2 = bt (5, bt (1, btempty, btempty), btempty): int BinaryTree;
+val Tree3 = bt (7, bt (4, btempty, btempty), bt (12, btempty, btempty)): int BinaryTree;
+val Tree = bt (7, bt (4, bt (2, btempty, btempty), bt (6, btempty, btempty)), bt (12, bt (9, btempty, btempty), bt (15, btempty, ...))): int BinaryTree;
+
+val lookup = fn: int BinaryTree * int -> bool;
+val it = true: bool;
+val it = false: bool;
+val it = true: bool;
+val it = true: bool;
+val it = false: bool;
+
+val inorder = fn: ∀ 'a . 'a BinaryTree -> 'a list;
+val it = [2, 4, 6, 7, 9, 12, 15]: int list;
+val it = [4, 7, 12]: int list;
+
+val preorder = fn: ∀ 'a . 'a BinaryTree -> 'a list;
+val it = [7, 4, 2, 6, 12, 9, 15]: int list;
+val it = [7, 4, 12]: int list;
+
+val postorder = fn: ∀ 'a . 'a BinaryTree -> 'a list;
+val it = [2, 6, 4, 9, 15, 12, 7]: int list;
+val it = [4, 12, 7]: int list;
+
+val countNodes = fn: ∀ 'a . 'a BinaryTree -> int;
+val it = 7: int;
+val it = 3: int;
+
+val height = fn: ∀ 'a . 'a BinaryTree -> int;
+val it = 3: int;
+val it = 2: int;
+
+val Expression = bt ("+", bt ("*", bt ("+", bt (..., ...), bt ...), bt ("*", bt (...), bt ...)), bt ("*", bt ("1", btempty, btempty), bt ("6", btempty, ...))): string BinaryTree;
+
+val it = ["2", "+", "5", "*", "3", "*", "4", "+", "1", "*", "6"]: string list;
+val it = ["+", "*", "+", "2", "5", "*", "3", "4", "*", "1", "6"]: string list;
+val it = ["2", "5", "+", "3", "4", "*", "*", "1", "6", "*", "+"]: string list;
+
+----- End of Output -----
+
+Note: SOSML abbreviates deeply nested tree structures
+using ellipses. This is not an execution error.
