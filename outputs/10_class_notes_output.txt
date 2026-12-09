@@ -1,0 +1,35 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 10_class_notes.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val max = fn: int * int -> int;
+val it = 8: int;
+val fact = fn: int -> int;
+val it = 120: int;
+val it = 3628800: int;
+val fib = fn: int -> int;
+val it = 987: int;
+val t = (1, true, (1, 2)): int * bool * (int * int);
+val it = 1: int;
+val it = true: bool;
+val it = (1, 2): int * int;
+val it = 1: int;
+val it = 2: int;
+val it = []: ∀ 'a . 'a list;
+val length = fn: ∀ ''a . ''a list -> int;
+val it = 3: int;
+val isEmpty = fn: ∀ ''a . ''a list -> bool;
+val it = true: bool;
+val it = false: bool;
+val isEmptyPattern = fn: ∀ 'a . 'a list -> bool;
+val it = true: bool;
+val it = false: bool;
+
+----- End of Output -----
+
+Note: The Fibonacci test case was changed from
+fib(27) to fib(15) for faster execution in SOSML.
