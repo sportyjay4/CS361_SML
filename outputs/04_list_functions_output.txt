@@ -1,0 +1,36 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 04_list_functions.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val concat = fn: ∀ ''a . ''a list * ''a list -> ''a list;
+val it = [1, 2, 3, 4, 5]: int list;
+val it = [1, 2]: int list;
+val it = [1, 2]: int list;
+val length = fn: ∀ ''a . ''a list -> int;
+val it = 3: int;
+val it = 5: int;
+val it = 0: int;
+val isEmpty = fn: ∀ ''a . ''a list -> bool;
+val it = true: bool;
+val it = false: bool;
+val doubleall = fn: int list -> int list;
+val it = [2, 6, 10, 14]: int list;
+val it = [4, 8, 12]: int list;
+val reverse = fn: ∀ ''a . ''a list -> ''a list;
+val it = [3, 2, 1]: int list;
+val it = [20, 15, 10, 5]: int list;
+val sumList = fn: int list -> int;
+val it = 15: int;
+val it = 0: int;
+val addFive = fn: int list -> int list;
+val it = [6, 7, 8]: int list;
+val it = [10, 15, 20]: int list;
+val it = false: bool;
+val it = false: bool;
+val it = true: bool;
+
+----- End of Output -----
