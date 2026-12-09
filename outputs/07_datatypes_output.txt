@@ -1,0 +1,60 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 07_datatypes.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val Zero = Zero: Nat;
+val Suc = Suc: Nat -> Nat;
+
+datatype Nat = {
+    con Zero = Zero: Nat;
+    con Suc = Suc: Nat -> Nat;
+};
+
+val zero = Zero: Nat;
+val one = Suc Zero: Nat;
+val two = Suc (Suc Zero): Nat;
+val three = Suc (Suc (Suc Zero)): Nat;
+
+val plus = fn: Nat -> Nat -> Nat;
+val it = Suc (Suc Zero): Nat;
+val it = Suc (Suc (Suc (Suc (Suc Zero)))): Nat;
+val it = Suc (Suc (Suc Zero)): Nat;
+
+val times = fn: Nat -> Nat -> Nat;
+val it = Suc Zero: Nat;
+val it = Suc (Suc (Suc (Suc (Suc (Suc Zero))))): Nat;
+val it = Zero: Nat;
+
+val natint = fn: Nat -> int;
+val it = 0: int;
+val it = 1: int;
+val it = 3: int;
+
+val intnat = fn: int -> Nat;
+val it = Zero: Nat;
+val it = Suc (Suc (Suc Zero)): Nat;
+val it = Suc (Suc (Suc (Suc (Suc Zero)))): Nat;
+
+val it = 7: int;
+val it = 10: int;
+
+val Red = Red: Color;
+val Green = Green: Color;
+val Blue = Blue: Color;
+
+datatype Color = {
+    con Red = Red: Color;
+    con Green = Green: Color;
+    con Blue = Blue: Color;
+};
+
+val colorName = fn: Color -> string;
+val it = "Red": string;
+val it = "Green": string;
+val it = "Blue": string;
+
+----- End of Output -----
