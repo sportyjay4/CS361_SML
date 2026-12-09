@@ -1,0 +1,41 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 05_pattern_matching.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val fact = fn: int -> int;
+val it = 1: int;
+val it = 120: int;
+val it = 3628800: int;
+val fib = fn: int -> int;
+val it = 8: int;
+val it = 89: int;
+val it = 987: int;
+val length = fn: ∀ 'a . 'a list -> int;
+val it = 0: int;
+val it = 3: int;
+val isEmpty = fn: ∀ 'a . 'a list -> bool;
+val it = true: bool;
+val it = false: bool;
+val reverse = fn: ∀ 'a . 'a list -> 'a list;
+val it = [3, 2, 1]: int list;
+val it = [3.5, 2.5, 1.5]: real list;
+val concat = fn: ∀ 'a . 'a list * 'a list -> 'a list;
+val it = [1, 2, 3, 4]: int list;
+val sumList = fn: int list -> int;
+val it = 15: int;
+val it = 0: int;
+val doubleall = fn: int list -> int list;
+val it = [2, 6, 10, 14]: int list;
+val addFive = fn: int list -> int list;
+val it = [6, 7, 8]: int list;
+val filterEven = fn: int list -> int list;
+val it = [2, 4, 6]: int list;
+
+----- End of Output -----
+
+Note: The Fibonacci test case was changed from
+fib(27) to fib(15) for faster execution in SOSML.
