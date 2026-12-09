@@ -28,7 +28,7 @@ fun fib(n) =
 fib(0);
 fib(5);
 fib(10);
-fib(27);
+fib(15);
 
 (* Greatest Common Divisor *)
 
