@@ -59,7 +59,7 @@ fib(0);
 fib(1);
 fib(5);
 fib(10);
-fib(27);
+fib(15);
 
 (* Question 5: Add 5 to all elements of a list
    without map and with map *)
