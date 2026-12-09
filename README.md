@@ -73,6 +73,26 @@ Each file contains function definitions and test cases.
 - Implement higher-order and curried functions.
 - Create custom datatypes and binary trees.
 
+## Execution Results
+
+All 11 SML programs have been successfully executed
+and tested using the SOSML online interpreter.
+
+The execution results are stored in the separate
+`outputs/` folder. Each source code file has a
+corresponding text file containing its execution output.
+
+Some Fibonacci test cases were changed from fib(27)
+to fib(15) to reduce execution time in the online
+interpreter without modifying the original functions.
+
+- Total SML programs: 11
+- Successfully executed: 11
+- Execution output files: 11
+- Interpreter: SOSML
+
+Online interpreter: https://sosml.org/
+
 ## References
 
 - CS361 SML Lecture Slides
