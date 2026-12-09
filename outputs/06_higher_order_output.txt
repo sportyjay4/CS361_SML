@@ -1,0 +1,40 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 06_higher_order.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val apply = fn: ∀ ''a 'b . (''a -> 'b) * ''a list -> 'b list;
+val square = fn: int -> int;
+val it = [4, 9, 16]: int list;
+val double = fn: int -> int;
+val it = [2, 6, 10, 14]: int list;
+val it = [4, 9, 16]: int list;
+val it = [2, 6, 10, 14]: int list;
+val addFive = fn: int list -> int list;
+val it = [6, 7, 8]: int list;
+val it = [10, 15, 20]: int list;
+val it = [1, 4, 9, 16]: int list;
+val it = [3, 6, 9]: int list;
+val it = [11, 12, 13]: int list;
+val exp = fn: int * int -> int;
+val it = 8: int;
+val it = 81: int;
+val exp1 = fn: int -> int -> int;
+val it = 8: int;
+val it = 81: int;
+val powerThree = fn: int -> int;
+val powerTen = fn: int -> int;
+val it = 9: int;
+val it = 27: int;
+val it = 100: int;
+val it = 1000: int;
+val add = fn: int -> int -> int;
+val it = 8: int;
+val addTen = fn: int -> int;
+val it = 15: int;
+val it = 30: int;
+
+----- End of Output -----
