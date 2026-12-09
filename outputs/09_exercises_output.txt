@@ -1,0 +1,41 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 09_exercises.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val a = 10: int;
+val b = 5.5: real;
+val c = true: bool;
+val d = "Hello": string;
+val e = #"A": char;
+val u = (): unit;
+val t = (5, 3.5): int * real;
+val first = fn: int * real -> int;
+val it = 5: int;
+val boolList = [true, false, true]: bool list;
+val nestedBoolList = [[true, false], [false, true]]: bool list list;
+val f = fn: int * real -> real;
+val it = 3.0: real;
+val it = 5.5: real;
+val fib = fn: int -> int;
+val it = 1: int;
+val it = 1: int;
+val it = 8: int;
+val it = 89: int;
+val it = 987: int;
+val addFive = fn: int list -> int list;
+val it = [6, 7, 8]: int list;
+val it = [10, 15, 20]: int list;
+val it = []: int list;
+val addFiveMap = fn: int list -> int list;
+val it = [6, 7, 8]: int list;
+val it = [10, 15, 20]: int list;
+val it = []: int list;
+
+----- End of Output -----
+
+Note: The Fibonacci test case was changed from
+fib(27) to fib(15) for faster execution in SOSML.
