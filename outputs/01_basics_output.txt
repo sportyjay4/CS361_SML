@@ -1,0 +1,39 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 01_basics.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val it = 10: int;
+val it = 3.5: real;
+val it = true: bool;
+val it = false: bool;
+val it = "Hello World": string;
+val it = 5: int;
+val it = 6: int;
+val it = 15: int;
+val it = 5: int;
+val it = 1: int;
+val it = 5.0: real;
+val it = false: bool;
+val it = false: bool;
+val it = true: bool;
+val x = 10: int;
+val y = 20: int;
+val result = 30: int;
+val it = 30: int;
+val double = fn: int -> int;
+val it = 10: int;
+val it = 20: int;
+val square = fn: int -> int;
+val it = 16: int;
+val max = fn: int * int -> int;
+val it = 8: int;
+val maxThree = fn: int * int * int -> int;
+val it = 7: int;
+val f = fn: real * real -> real;
+val it = 8.5: real;
+
+----- End of Output -----
