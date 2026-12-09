@@ -1,0 +1,35 @@
+CS361 - Programming Languages
+Student: Jaydautt Shastri
+Program: 02_recursion.sml
+Interpreter: SOSML
+Status: Successfully Executed
+
+----- Execution Output -----
+
+val max = fn: int * int -> int;
+val it = 8: int;
+val it = 10: int;
+val fact = fn: int -> int;
+val it = 1: int;
+val it = 120: int;
+val it = 3628800: int;
+val fib = fn: int -> int;
+val it = 1: int;
+val it = 8: int;
+val it = 89: int;
+val it = 987: int;
+val gcd = fn: int * int -> int;
+val it = 6: int;
+val it = 5: int;
+val it = 5: int;
+val sum = fn: int -> int;
+val it = 15: int;
+val it = 55: int;
+val power = fn: int * int -> int;
+val it = 8: int;
+val it = 81: int;
+
+----- End of Output -----
+
+Note: The Fibonacci test case was changed from
+fib(27) to fib(15) for faster execution in SOSML.
